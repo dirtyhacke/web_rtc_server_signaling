@@ -1,0 +1,12 @@
+{
+  "name": "webrtc-signaling-server",
+  "type": "module",
+  "main": "server/signalingServer.js",
+  "scripts": {
+    "start": "node server/signalingServer.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
